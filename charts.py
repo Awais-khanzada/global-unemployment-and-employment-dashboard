@@ -116,7 +116,7 @@ def make_chart(kind, df):
         ax.set_xlabel("Unemployment Rate (%)", fontsize=10, labelpad=8)
         ax.set_ylabel("Frequency", fontsize=10, labelpad=8)
 
-    # 6. Box Plot (Bubbles/outliers removed with showfliers=False)
+    # 6. Box Plot (Outliers enabled with showfliers=True)
     elif kind == "Box Plot":
         sns.boxplot(
             data=data,
@@ -124,7 +124,7 @@ def make_chart(kind, df):
             y=col,
             ax=ax,
             palette="Set2",
-            showfliers=False,
+            showfliers=True,
         )
         ax.set_title("Unemployment Spread by Income Group", fontsize=12, fontweight="bold")
         ax.set_xlabel("Income Group", fontsize=10)
