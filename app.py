@@ -6,7 +6,7 @@ from filters import apply_filters
 from charts import make_chart
 
 st.set_page_config(
-    page_title="Global Employment Dashboard",
+    page_title="Global Employment & Unemployment Dashboard",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
