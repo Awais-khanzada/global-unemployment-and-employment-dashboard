@@ -12,14 +12,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Sidebar mein Theme Toggle button (Default: Dark)
-theme_choice = st.sidebar.radio(
-    "🎨 Choose Theme",
-    ["Dark", "Light"],
-    index=0,
-    horizontal=True
-)
-
 # Force equal alignment and clean sizing for all chart images in columns
 st.markdown(
     """
@@ -33,27 +25,6 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-
-# Agar user Light select kare to Light CSS apply hogi
-if theme_choice == "Light":
-    st.markdown(
-        """
-        <style>
-        .stApp, [data-testid="stHeader"] {
-            background-color: #FFFFFF !important;
-            color: #000000 !important;
-        }
-        [data-testid="stSidebar"] {
-            background-color: #F0F2F6 !important;
-            color: #000000 !important;
-        }
-        h1, h2, h3, h4, h5, h6, p, label, span, .stMarkdown, [data-testid="stMetricValue"], [data-testid="stMetricLabel"] {
-            color: #000000 !important;
-        }
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
 
 DATA_PATH = Path("data/world_bank_employment_indicators.csv")
 
